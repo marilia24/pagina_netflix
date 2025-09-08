@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+body, html {
+  height: 100%;
+  width: 100%;
+}
+
+.background {
+  background-image: url('https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPk45qp4iVX2ltVpIIYL7DKD9lZTRWpDVQhMGnm7rk66DcSLR_m0NgI6ScrlgKigcCUwv1FtGDUAucTHtYJ2Bgbhxw-xnbuIx-0kEIkQQqIsw29qZz-U9DiV6g9tQ4KW9p8z51nGo8gRw/s1170/netflix-servico-distribuicao-jogos-mobile.jpg');
+  background-size: cover;
+  background-position: center;
+  height: 100%;
+  width: 100%;
+  position: relative;
+}
+
+.background::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba(0, 0, 0, 0.6); 
+}
+
+.login-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: rgba(52, 52, 51, 0.75);
+  padding: 60px 68px 40px;
+  width: 320px;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.login-container h2 {
+  margin-bottom: 25px;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.login-container input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  background-color: #333;
+  border: none;
+  color: #fff;
+  border-radius: 4px;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 12px;
+  background-color: #f9f902;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.login-container .options {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #b3b3b3;
+  margin-bottom: 24px;
+}
+
+.login-container .options a {
+  color: #b3b3b3;
+  text-decoration: none;
+}
+
+.signup {
+  font-size: 14px;
+  color: #737373;
+}
+
+.signup a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.signup small {
+  display: block;
+  margin-top: 16px;
+  color: #8c8c8c;
+  font-size: 12px;
+}
